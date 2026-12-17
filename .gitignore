@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.DS_Store
+.env
+*.pyc
+ch13-wider-world/out/rough_v1/p[123].zip
